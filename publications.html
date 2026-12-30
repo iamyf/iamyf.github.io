@@ -147,6 +147,21 @@
             color: var(--text-secondary);
         }
 
+        a.venue-name {
+            text-decoration: none;
+        }
+
+        a.venue-name::after {
+            content: " ↗";
+        }
+
+        a.venue-name:hover,
+        a.venue-name:focus-visible {
+            background-color: var(--primary-color);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
         .venue-name {
             display: inline-block;
             padding: 2px 10px;
@@ -246,7 +261,7 @@
                 <div class="pub-item corresponding">
                     <div class="pub-title">3CBench: A Unified Benchmarking Framework for the Computing Capacity of Heterogeneous AI Clusters</div>
                     <div class="pub-authors">Weixing Zhang, Xizhi Wang, Jun Yan, Jiasun Feng, Yiying Liu, Haiyan Li, Qun Chen, Zhe Tang, Xin Cui, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">CCF THPC 2026</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s42514-026-00290-1">CCF THPC 2026</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Theops: Efficient Parallelism Planning with Evolutionary Algorithm for LLM Training on Heterogeneous GPU Clusters</div>
@@ -254,49 +269,49 @@
                     <div class="pub-venue"><span class="venue-name">ICPADS26</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span></div>
                 </div>
                 <div class="pub-item corresponding">
-                    <div class="pub-title">Surkit: a toolkit for deep neural network surrogate model development</div>
+                    <div class="pub-title">SurKit: a toolkit for deep neural network surrogate model development</div>
                     <div class="pub-authors">Kejie Fu, Sheng Chen, Quanheng Song, Aimin Pan, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">MSN26</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://ieee-msn.org/2026/files/MSN2026_Program_at_a_Glance.pdf#page=27">MSN26</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">OptiCo: Adaptive Distributed Training Optimization via Collaborative Agent Reasoning</div>
                     <div class="pub-authors">Sheng Chen, Zhe Tang, Weixing Zhang, <strong>Fei Yang</strong>, Yuanyuan Wang, Tianlin Li, Yang Liu</div>
-                    <div class="pub-venue"><span class="venue-name">ACL26</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.18653/v1/2026.acl-long.1283">ACL26</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">AutoHAAP: Automated Heterogeneity-Aware Asymmetric Partitioning for LLM Training</div>
-                    <div class="pub-authors">Yuanyuan Wang, Nana Tang, Yuyang Wang, Shu Pan, Dingding Yu,Zeyue Wang,Mou Sun, Kejie Fu, Fangyu Wang, Yunchuan Chen, Ning Sun, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">HPCA26</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yuanyuan Wang, Nana Tang, Yuyang Wang, Shu Pan, Dingding Yu, Zeyue Wang, Mou Sun, Kejie Fu, Fangyu Wang, Yunchuan Chen, Ning Sun, <strong>Fei Yang</strong></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/hpca68181.2026.11408533">HPCA26</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">LaRA: Layer-wise Rank Allocation for Efficient Fine-tuning of Pruned Large Language Models</div>
                     <div class="pub-authors">Yuhua Zhou, Changhai Zhou, Shiyang Zhang, <strong>Fei Yang</strong>, Yi Zhang, Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">IPM26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.ipm.2025.104538">IPM26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search</div>
                     <div class="pub-authors">Xun Huang, Simeng Qin, Xiaoshuang Jia, Ranjie Duan, Huanqian Yan, Zhitao Zeng, <strong>Fei Yang</strong>, Yang Liu, Xiaojun Jia</div>
-                    <div class="pub-venue"><span class="venue-name">ICLR26</span> <span class="venue-top">CCF A</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://dblp.org/rec/conf/iclr/HuangQJDYZYLJ26">ICLR26</a> <span class="venue-top">CCF A</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Zip Your Data: Length-Adaptive Visual Token Optimization for Efficient Multi-Modal Training</div>
-                    <div class="pub-authors">Ning Sun,  Fangwen Wu, Yi Zhang, Si Chen, Xiuting Tao, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">ICASSP26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Ning Sun, Fangwen Wu, Yi Zhang, Si Chen, Xiuting Tao, <strong>Fei Yang</strong></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/icassp55912.2026.11461954">ICASSP26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">HOC: Hierarchical Overlapped Communication Optimization for Parallelism in Distributed Training</div>
                     <div class="pub-authors">Zeyue Wang, Yuanyuan Wang, Shu Pan, Yuyang Wang, Nana Tang, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">ISCAS26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/iscas66217.2026.11562076">ISCAS26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">HVM: A HV-Attention Based Multi-Modal Framework for Mathematical Expression Recognition</div>
                     <div class="pub-authors">Linnan Jiang, <strong>Fei Yang</strong>, Jiaojiao Ye, Weixing Zhang</div>
-                    <div class="pub-venue"><span class="venue-name">ICIC 2026</span> <span class="venue-journal">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/978-981-92-3417-2_25">ICIC 2026</a> <span class="venue-journal">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution</div>
                     <div class="pub-authors">Yuhua Zhou, Shichao Weng, Changhai Zhou, Yuhan Wu, Qian Qiao, Jun Gao, <strong>Fei Yang</strong>, Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ACL Findings 26</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.18653/v1/2026.findings-acl.991">ACL Findings 26</a> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
             </div>
         </div>
@@ -304,39 +319,39 @@
             <div class="year-header">2025</div>
             <div class="pub-list">
                 <div class="pub-item corresponding">
-                    <div class="pub-title">Parameter-Efficient Fine-Tuning in Large Models: A Survey of Methodologies</div>
+                    <div class="pub-title">Parameter-efficient fine-tuning in large language models: a survey of methodologies</div>
                     <div class="pub-authors">Luping Wang, Sheng Chen, Linnan Jiang, Shu Pan, Runze Cai, Sen Yang, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">Artificial Intelligence Review </span> <span class="venue-journal">中科院一区</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s10462-025-11236-4">Artificial Intelligence Review</a> <span class="venue-journal">中科院一区</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title"> BSLoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing</div>
-                    <div class="pub-authors">Yuhua Zhou, Ruifeng Li, Changhai Zhou,  <strong>Fei Yang</strong>, Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ICML25</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yuhua Zhou, Ruifeng Li, Changhai Zhou, <strong>Fei Yang</strong>, Aimin Pan</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://proceedings.mlr.press/v267/zhou25k.html">ICML25</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Towards Global Reaction Feasibility and Robustness Prediction with High Throughput Data and Bayesian Deep Learning</div>
-                    <div class="pub-authors">Xiaoxue Wang, Haowen Zhong, Yilan Liu, Haibin Sun, Yuru Liu, Rentao Zhang, Baochen Li, Yi Yang, Yuqing Huang, <strong>Fei Yang</strong>, Frankie Mak, Klement Foo, Sen Lin, Tianshu Yu, and Peng Wang </div>
-                    <div class="pub-venue"><span class="venue-name">Nature Communications</span> <span class="venue-journal">中科院一区</span></div>
+                    <div class="pub-authors">Haowen Zhong, Yilan Liu, Haibin Sun, Yuru Liu, Rentao Zhang, Baochen Li, Yi Yang, Yuqing Huang, <strong>Fei Yang</strong>, Frankie S. Mak, Klement Foo, Sen Lin, Tianshu Yu, Peng Wang, Xiaoxue Wang</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1038/s41467-025-59812-0">Nature Communications</a> <span class="venue-journal">中科院一区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Deep Face Leakage: Inverting High-quality Faces from Gradients Using Residual Optimization</div>
                     <div class="pub-authors">Xu Zhang, Tao Xiang, Shangwei Guo, <strong>Fei Yang</strong>, Tianwei Zhang.</div>
-                    <div class="pub-venue"><span class="venue-name">TiP</span> <span class="venue-journal">中科院一区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/TIP.2025.3533210">TiP</a> <span class="venue-journal">中科院一区</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">On the performance and memory footprint of distributed training: An empirical study on transformers</div>
-                    <div class="pub-authors">Zhengxian Lu, Fangyu Wang, Zhiwei Xu , <strong>Fei Yang</strong>, Tao Li. </div>
-                    <div class="pub-venue"><span class="venue-name">Software:Practice and Experience. </span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Zhengxian Lu, Fangyu Wang, Zhiwei Xu, <strong>Fei Yang</strong>, Tao Li.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1002/spe.3421">Software:Practice and Experience.</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">ADFQ-ViT: Activation-Distribution-Friendly post-training Quantization for Vision Transformers</div>
                     <div class="pub-authors">Yanfeng Jiang, Ning Sun, Xueshuo Xie, <strong>Fei Yang</strong>, Tao Li.</div>
-                    <div class="pub-venue"><span class="venue-name">Neural Networks</span> <span class="venue-journal">CCF B</span> <span class="venue-journal" style="background-color: #f59e0b;">中科院二区</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.neunet.2025.107289">Neural Networks</a> <span class="venue-journal">CCF B</span> <span class="venue-journal" style="background-color: #f59e0b;">中科院二区</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Environment Independent Device-Free Gait Recognition Using Channel State Information</div>
                     <div class="pub-authors">Sheng Chen, Bangzhou Xin, <strong>Fei Yang</strong> and Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ISPA25</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/ISPA67752.2025.00081">ISPA25</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">A Pipeline Method of DSL Code Generation in Low-code Platforms</div>
@@ -349,39 +364,39 @@
             <div class="year-header">2024</div>
             <div class="pub-list">
                 <div class="pub-item first-author">
-                    <div class="pub-title">Robust and Privacy-Preserving Collaborative Learning: A Comprehensive Survey</div>
-                    <div class="pub-authors"><strong>Fei Yang</strong>, Xu Zhang, Shangwei Guo, Daiyuan Chen, Tianwei Zhang, Yan Gan, Tao Xiang, Yang Liu.</div>
-                    <div class="pub-venue"><span class="venue-name">Artificial Intelligence Review </span> <span class="venue-journal">中科院一区</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-title">Robust and privacy-preserving collaborative training: a comprehensive survey</div>
+                    <div class="pub-authors"><strong>Fei Yang</strong>, Xu Zhang, Shangwei Guo, Daiyuan Chen, Yan Gan, Tao Xiang, Yang Liu</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s10462-024-10797-0">Artificial Intelligence Review</a> <span class="venue-journal">中科院一区</span> <span class="badge-first">First Author</span></div>
                 </div>
                 <div class="pub-item">
-                    <div class="pub-title">Cpt: A pre-trained unbalanced transformer for both chinese language understanding and generation</div>
-                    <div class="pub-authors">Yunfan Shao, Zhichao Geng, Yitao Liu, Junqi Dai, <strong>Fei Yang</strong>, Li Zhe, Hujun Bao, Xipeng Qiu</div>
-                    <div class="pub-venue"><span class="venue-name">Science China-Information Science</span> <span class="venue-top">CCF A</span></div>
+                    <div class="pub-title">CPT: a pre-trained unbalanced transformer for both Chinese language understanding and generation</div>
+                    <div class="pub-authors">Yunfan Shao, Zhichao Geng, Yitao Liu, Junqi Dai, Hang Yan, <strong>Fei Yang</strong>, Zhe Li, Hujun Bao, Xipeng Qiu</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s11432-021-3536-5">Science China Information Sciences</a> <span class="venue-top">CCF A</span></div>
                 </div>
                 <div class="pub-item first-author">
                     <div class="pub-title">Holmes: Towards Distributed Training Across Clusters with Heterogeneous NIC Environment</div>
-                    <div class="pub-authors"><strong>Fei Yang</strong>, Shuang Peng, Ning Sun, Fangyu Wang, Yuanyuan Wang, Fu Wu, Jiezhong Qiu, Aimn Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ICPP24</span> <span class="venue-journal">CCF B</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-authors"><strong>Fei Yang</strong>, Shuang Peng, Ning Sun, Fangyu Wang, Yuanyuan Wang, Fu Wu, Jiezhong Qiu, Aimin Pan</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1145/3673038.3673095">ICPP24</a> <span class="venue-journal">CCF B</span> <span class="badge-first">First Author</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Wi-Fi based Gait Recognition using Spectrogram and Phase</div>
                     <div class="pub-authors">Sheng Chen, <strong>Fei Yang</strong>, Aimin Pan, Zhewei Mei.</div>
-                    <div class="pub-venue"><span class="venue-name">ICME24</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/ICME57554.2024.10688316">ICME24</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">FlattenQuant: Breaking Through the Inference Compute-bound for Large Language Models with Per-tensor Quantization</div>
-                    <div class="pub-authors">Yi Zhang, <strong>Fei Yang</strong>, Shuang Peng, Fangyu Wang, Aimin Pan. </div>
-                    <div class="pub-venue"><span class="venue-name">LREC-Coling24</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yi Zhang, <strong>Fei Yang</strong>, Shuang Peng, Fangyu Wang, Aimin Pan.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://aclanthology.org/2024.lrec-main.648/">LREC-Coling24</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">MEFold: Memory-Efficient Optimization for Protein Language Models via Chunk and Quantization</div>
-                    <div class="pub-authors">Yanfeng Jiang, Ning Sun, Zhengxian Lu, Shuang Peng, Yi Zhang, <strong>Fei Yang</strong>, Tao Li. </div>
-                    <div class="pub-venue"><span class="venue-name">IJCNN24</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yanfeng Jiang, Ning Sun, Zhengxian Lu, Shuang Peng, Yi Zhang, <strong>Fei Yang</strong>, Tao Li.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/IJCNN60899.2024.10651470">IJCNN24</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Quantitative evaluation of deep learning frameworks in heterogeneous computing environment</div>
                     <div class="pub-authors">Zhengxian Lu, Chengkun Du, Yanfeng Jiang, Xueshuo Xie, Tao Li, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">CCF THPC</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s42514-023-00168-6">CCF THPC</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span></div>
                 </div>
             </div>
         </div>
@@ -389,24 +404,29 @@
             <div class="year-header">2023</div>
             <div class="pub-list">
                 <div class="pub-item">
+                    <div class="pub-title">A novel seminar learning framework for weakly supervised salient object detection</div>
+                    <div class="pub-authors">Yan Liu, Yunzhou Zhang, Zhenyu Wang, <strong>Fei Yang</strong>, Feng Qiu, Sonya Coleman, Dermot Kerr</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.engappai.2023.106961">Engineering Applications of Artificial Intelligence</a></div>
+                </div>
+                <div class="pub-item">
                     <div class="pub-title">Learning from biased crowdsourced labeling with deep clustering</div>
                     <div class="pub-authors">Ming Wu, Qianmu Li, <strong>Fei Yang</strong>, Jing Zhang, Victor S Sheng, Jun Hou</div>
-                    <div class="pub-venue"><span class="venue-name">Expert Systems with Applications</span> <span class="venue-journal">中科院一区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.eswa.2022.118608">Expert Systems with Applications</a> <span class="venue-journal">中科院一区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Where to go next for recommender systems? id-vs. modality-based recommender models revisited</div>
                     <div class="pub-authors">Zheng Yuan, Fajie Yuan, Yu Song, Youhua Li, Junchen Fu, <strong>Fei Yang</strong>, Yunzhu Pan, Yongxin Ni.</div>
-                    <div class="pub-venue"><span class="venue-name">SigIR</span> <span class="venue-top">CCF A</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1145/3539618.3591932">SigIR</a> <span class="venue-top">CCF A</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Exploring Post-Training Quantization of Protein Language Models</div>
                     <div class="pub-authors">Shuang Peng, <strong>Fei Yang</strong>, Ning Sun, Sheng Chen, Yanfeng Jiang, Aimin Pan.</div>
-                    <div class="pub-venue"><span class="venue-name">BIBM23</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/bibm58861.2023.10385775">BIBM23</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Can App Reviews Help Developers to Improve Mobile User Interface Design?</div>
                     <div class="pub-authors">Wenge Le, Yong Wang, Cuiyun Gao, Liangfen Wei, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name"> Journal of Internet Technology</span> <span class="venue-journal" style="background-color: #8b5cf6;">中科院四区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.53106/160792642023072404013">Journal of Internet Technology</a> <span class="venue-journal" style="background-color: #8b5cf6;">中科院四区</span></div>
                 </div>
             </div>
         </div>
@@ -416,42 +436,42 @@
                 <div class="pub-item">
                     <div class="pub-title">An effective coaxiality measurement for twist drill based on line structured light sensor</div>
                     <div class="pub-authors">Ailing Cheng, Jiaojiao Ye, <strong>Fei Yang</strong>, Shufang Lu, Fei Gao.</div>
-                    <div class="pub-venue"><span class="venue-name">IEEE Transactions on Instrumentation and Measurement</span> <span class="venue-journal">中科院一区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/TIM.2022.3198488">IEEE Transactions on Instrumentation and Measurement</a> <span class="venue-journal">中科院一区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Exploring evolution-aware &-free protein language models as protein function predictors</div>
                     <div class="pub-authors">Mingyang Hu, Fajie Yuan, Kevin Yang, Fusong Ju, Jin Su, Hui Wang, <strong>Fei Yang</strong>, Qiuyang Ding.</div>
-                    <div class="pub-venue"><span class="venue-name">NIPS</span> <span class="venue-top">CCF A</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://proceedings.neurips.cc/paper_files/paper/2022/hash/fe066022bab2a6c6a3c57032a1623c70-Abstract-Conference.html">NIPS</a> <span class="venue-top">CCF A</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Learning unbiased transferability for domain adaptation by uncertainty modeling</div>
                     <div class="pub-authors">Jian Hu, Haowen Zhong, <strong>Fei Yang</strong>, Shaogang Gong, Guile Wu, Junchi Yan</div>
-                    <div class="pub-venue"><span class="venue-name">ECCV22</span> <span class="venue-journal">CCF B</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/978-3-031-19821-2_13">ECCV22</a> <span class="venue-journal">CCF B</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Arobert: An asr robust pre-trained language model for spoken language understanding</div>
                     <div class="pub-authors">Chengyu Wang, Suyang Dai, Yipeng Wang, <strong>Fei Yang</strong>, Minghui Qiu, Kehan Chen, Wei Zhou, Jun Huang</div>
-                    <div class="pub-venue"><span class="venue-name">TASLP</span> <span class="venue-journal">CCF B</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/TASLP.2022.3153268">TASLP</a> <span class="venue-journal">CCF B</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Complementary characteristics fusion network for weakly supervised salient object detection</div>
                     <div class="pub-authors">Yan Liu, Yunzhou Zhang, Zhenyu Wang, <strong>Fei Yang</strong>, Cao Qin, Feng Qiu, Sonya Coleman, Dermot Kerr</div>
-                    <div class="pub-venue"><span class="venue-name"> Image and Vision Computing.</span> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.imavis.2022.104536">Image and Vision Computing.</a> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Emerging topic identification from app reviews via adaptive online biterm topic modeling</div>
                     <div class="pub-authors">Wan Zhou, Yong Wang, Cuiyun Gao, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">Frontiers of Information Technology & Electronic Engineering</span> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1631/FITEE.2100465">Frontiers of Information Technology & Electronic Engineering</a> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Measuring programming ability for novice programmers</div>
                     <div class="pub-authors">Xue Wang, Yong Wang, <strong>Fei Yang</strong>, Wenge Le, Shouhang Wang</div>
-                    <div class="pub-venue"><span class="venue-name"> Journal of Internet Technology</span> <span class="venue-journal" style="background-color: #8b5cf6;">中科院四区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.53106/160792642022052303015">Journal of Internet Technology</a> <span class="venue-journal" style="background-color: #8b5cf6;">中科院四区</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">Towards Unified Prompt Tuning for Few-shot Text Classification </div>
                     <div class="pub-authors">Jianing Wang, Chengyu Wang, Fuli Luo, Chuanqi Tan, Minghui Qiu, <strong>Fei Yang</strong>, Qiuhui Shi, Songfang Huang, Ming Gao</div>
-                    <div class="pub-venue"><span class="venue-name">EMNLP22</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.18653/v1/2022.findings-emnlp.37">Findings of EMNLP 2022</a></div>
                 </div>
             </div>
         </div>
@@ -460,23 +480,23 @@
             <div class="pub-list">
                 <div class="pub-item">
                     <div class="pub-title">Meta Distant Transfer Learning for Pre-trained Language Models</div>
-                    <div class="pub-authors">Chengyu Wang, Haojie Pan, Minghui Qiu, Jun Huang, <strong>Fei Yang</strong>, Yin Zhang. </div>
-                    <div class="pub-venue"><span class="venue-name">EMNLP21</span> <span class="venue-journal">CCF B</span></div>
+                    <div class="pub-authors">Chengyu Wang, Haojie Pan, Minghui Qiu, Jun Huang, <strong>Fei Yang</strong>, Yin Zhang.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.18653/v1/2021.emnlp-main.768">EMNLP21</a> <span class="venue-journal">CCF B</span></div>
                 </div>
                 <div class="pub-item first-author">
                     <div class="pub-title">The pi-Calculus is Behaviourally Complete and Orbit-Finitely Executable</div>
                     <div class="pub-authors">Bas Luttik, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">LMCS</span> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.23638/lmcs-17%281:14%292021">LMCS</a> <span class="venue-journal" style="background-color: #6b7280;">CCF C</span> <span class="badge-first">First Author</span></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">A survey on tackling software configuration faults</div>
                     <div class="pub-authors">Wenge Le, Yong Wang, <strong>Fei Yang</strong>, Xue Wang, Shouhang Wang</div>
-                    <div class="pub-venue"><span class="venue-name">ISSSR</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/ISSSR53171.2021.00036">ISSSR</a></div>
                 </div>
                 <div class="pub-item">
                     <div class="pub-title">OneFlow: Redesign the Distributed Deep Learning Framework from Scratch</div>
                     <div class="pub-authors">Jinhui Yuan, Xinqi Li, Cheng Cheng, Juncheng Liu, Ran Guo, Shenghang Cai, Chi Yao, <strong>Fei Yang</strong>, Xiaodong Yi, Chuan Wu, Haoran Zhang, Jie Zhao</div>
-                    <div class="pub-venue"><span class="venue-name">arxiv</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://arxiv.org/abs/2110.15032">arxiv</a></div>
                 </div>
             </div>
         </div>
@@ -484,9 +504,9 @@
             <div class="year-header">2017</div>
             <div class="pub-list">
                 <div class="pub-item first-author">
-                    <div class="pub-title">Sequential Composition in the Presence of Intermediate Termination</div>
+                    <div class="pub-title">Sequential Composition in the Presence of Intermediate Termination (Extended Abstract)</div>
                     <div class="pub-authors">Jos Baeten, Bas Luttik, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">Express/SoS17</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.4204/eptcs.255.1">Express/SoS17</a> <span class="badge-first">First Author</span></div>
                 </div>
             </div>
         </div>
@@ -496,7 +516,7 @@
                 <div class="pub-item first-author">
                     <div class="pub-title">On the Executability of Interactive Computation</div>
                     <div class="pub-authors">Bas Luttik, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">CiE16</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/978-3-319-40189-8_32">CiE16</a> <span class="badge-first">First Author</span></div>
                 </div>
             </div>
         </div>
@@ -511,12 +531,12 @@
                 <div class="pub-item first-author">
                     <div class="pub-title">A polynomial time algorithm for checking regularity of totally normed process algebra</div>
                     <div class="pub-authors"><strong>Fei Yang</strong>, Hao Huang</div>
-                    <div class="pub-venue"><span class="venue-name">JSJTU</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1007/s12204-014-1555-x">JSJTU</a> <span class="badge-first">First Author</span></div>
                 </div>
                 <div class="pub-item first-author">
-                    <div class="pub-title">Executability behaviour and the pi-calculus</div>
+                    <div class="pub-title">Executable Behaviour and the π-Calculus (extended abstract)</div>
                     <div class="pub-authors">Bas Luttik, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">ICE15</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.4204/eptcs.189.5">ICE15</a> <span class="badge-first">First Author</span></div>
                 </div>
             </div>
         </div>
@@ -526,7 +546,7 @@
                 <div class="pub-item">
                     <div class="pub-title">An interpretation of Erlang into value-passing Calculus</div>
                     <div class="pub-authors">Hao Huang, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">Journal of Networks</span> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.4304/jnw.8.7.1504-1513">Journal of Networks</a> <span class="venue-journal" style="background-color: #6366f1;">中科院三区</span></div>
                 </div>
             </div>
         </div>

@@ -538,6 +538,21 @@
             background-color: #1d4ed8;
         }
     
+        a.venue-name {
+            text-decoration: none;
+        }
+
+        a.venue-name::after {
+            content: " ↗";
+        }
+
+        a.venue-name:hover,
+        a.venue-name:focus-visible {
+            background-color: var(--primary-color);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
         .venue-name {
             display: inline-block;
             padding: 2px 10px;
@@ -704,62 +719,62 @@
                 <div class="pub-item corresponding">
                     <div class="pub-title">OptiCo: Adaptive Distributed Training Optimization via Collaborative Agent Reasoning</div>
                     <div class="pub-authors">Sheng Chen, Zhe Tang, Weixing Zhang, <strong>Fei Yang</strong>, Yuanyuan Wang, Tianlin Li, Yang Liu</div>
-                    <div class="pub-venue"><span class="venue-name">ACL26</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.18653/v1/2026.acl-long.1283">ACL26</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">AutoHAAP: Automated Heterogeneity-Aware Asymmetric Partitioning for LLM Training</div>
-                    <div class="pub-authors">Yuanyuan Wang, Nana Tang, Yuyang Wang, Shu Pan, Dingding Yu,Zeyue Wang,Mou Sun, Kejie Fu, Fangyu Wang, Yunchuan Chen, Ning Sun, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">HPCA26</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yuanyuan Wang, Nana Tang, Yuyang Wang, Shu Pan, Dingding Yu, Zeyue Wang, Mou Sun, Kejie Fu, Fangyu Wang, Yunchuan Chen, Ning Sun, <strong>Fei Yang</strong></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/hpca68181.2026.11408533">HPCA26</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">LaRA: Layer-wise Rank Allocation for Efficient Fine-tuning of Pruned Large Language Models</div>
                     <div class="pub-authors">Yuhua Zhou, Changhai Zhou, Shiyang Zhang, <strong>Fei Yang</strong>, Yi Zhang, Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">IPM26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.ipm.2025.104538">IPM26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Zip Your Data: Length-Adaptive Visual Token Optimization for Efficient Multi-Modal Training</div>
-                    <div class="pub-authors">Ning Sun,  Fangwen Wu, Yi Zhang, Si Chen, Xiuting Tao, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">ICASSP26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Ning Sun, Fangwen Wu, Yi Zhang, Si Chen, Xiuting Tao, <strong>Fei Yang</strong></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/icassp55912.2026.11461954">ICASSP26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">HOC: Hierarchical Overlapped Communication Optimization for Parallelism in Distributed Training</div>
                     <div class="pub-authors">Zeyue Wang, Yuanyuan Wang, Shu Pan, Yuyang Wang, Nana Tang, <strong>Fei Yang</strong></div>
-                    <div class="pub-venue"><span class="venue-name">ISCAS26</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/iscas66217.2026.11562076">ISCAS26</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title"> BSLoRA: Enhancing the Parameter Efficiency of LoRA with Intra-Layer and Inter-Layer Sharing</div>
-                    <div class="pub-authors">Yuhua Zhou, Ruifeng Li, Changhai Zhou,  <strong>Fei Yang</strong>, Aimin Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ICML25</span> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yuhua Zhou, Ruifeng Li, Changhai Zhou, <strong>Fei Yang</strong>, Aimin Pan</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://proceedings.mlr.press/v267/zhou25k.html">ICML25</a> <span class="venue-top">CCF A</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">On the performance and memory footprint of distributed training: An empirical study on transformers</div>
-                    <div class="pub-authors">Zhengxian Lu, Fangyu Wang, Zhiwei Xu , <strong>Fei Yang</strong>, Tao Li. </div>
-                    <div class="pub-venue"><span class="venue-name">Software:Practice and Experience. </span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Zhengxian Lu, Fangyu Wang, Zhiwei Xu, <strong>Fei Yang</strong>, Tao Li.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1002/spe.3421">Software:Practice and Experience.</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">ADFQ-ViT: Activation-Distribution-Friendly post-training Quantization for Vision Transformers</div>
                     <div class="pub-authors">Yanfeng Jiang, Ning Sun, Xueshuo Xie, <strong>Fei Yang</strong>, Tao Li.</div>
-                    <div class="pub-venue"><span class="venue-name">Neural Networks</span> <span class="venue-journal">CCF B</span> <span class="venue-journal" style="background-color: #f59e0b;">中科院二区</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1016/j.neunet.2025.107289">Neural Networks</a> <span class="venue-journal">CCF B</span> <span class="venue-journal" style="background-color: #f59e0b;">中科院二区</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item first-author">
                     <div class="pub-title">Holmes: Towards Distributed Training Across Clusters with Heterogeneous NIC Environment</div>
-                    <div class="pub-authors"><strong>Fei Yang</strong>, Shuang Peng, Ning Sun, Fangyu Wang, Yuanyuan Wang, Fu Wu, Jiezhong Qiu, Aimn Pan</div>
-                    <div class="pub-venue"><span class="venue-name">ICPP24</span> <span class="venue-journal">CCF B</span> <span class="badge-first">First Author</span></div>
+                    <div class="pub-authors"><strong>Fei Yang</strong>, Shuang Peng, Ning Sun, Fangyu Wang, Yuanyuan Wang, Fu Wu, Jiezhong Qiu, Aimin Pan</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1145/3673038.3673095">ICPP24</a> <span class="venue-journal">CCF B</span> <span class="badge-first">First Author</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Wi-Fi based Gait Recognition using Spectrogram and Phase</div>
                     <div class="pub-authors">Sheng Chen, <strong>Fei Yang</strong>, Aimin Pan, Zhewei Mei.</div>
-                    <div class="pub-venue"><span class="venue-name">ICME24</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/ICME57554.2024.10688316">ICME24</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">FlattenQuant: Breaking Through the Inference Compute-bound for Large Language Models with Per-tensor Quantization</div>
-                    <div class="pub-authors">Yi Zhang, <strong>Fei Yang</strong>, Shuang Peng, Fangyu Wang, Aimin Pan. </div>
-                    <div class="pub-venue"><span class="venue-name">LREC-Coling24</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-authors">Yi Zhang, <strong>Fei Yang</strong>, Shuang Peng, Fangyu Wang, Aimin Pan.</div>
+                    <div class="pub-venue"><a class="venue-name" href="https://aclanthology.org/2024.lrec-main.648/">LREC-Coling24</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
                 <div class="pub-item corresponding">
                     <div class="pub-title">Exploring Post-Training Quantization of Protein Language Models</div>
                     <div class="pub-authors">Shuang Peng, <strong>Fei Yang</strong>, Ning Sun, Sheng Chen, Yanfeng Jiang, Aimin Pan.</div>
-                    <div class="pub-venue"><span class="venue-name">BIBM23</span> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
+                    <div class="pub-venue"><a class="venue-name" href="https://doi.org/10.1109/bibm58861.2023.10385775">BIBM23</a> <span class="venue-journal">CCF B</span> <span class="badge-corresponding">Corresponding</span></div>
                 </div>
             </div>
         </section>
