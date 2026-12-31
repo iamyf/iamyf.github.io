@@ -1,20 +1,4 @@
-<!DOCTYPE h
-            &lt;/div&gt;
-
-            &lt;div class="research-interests"&gt;
-                &lt;h3&gt;Research Interests&lt;/h3&gt;
-                &lt;ul&gt;
-                    &lt;li&gt;Distributed Computing Theory&lt;/li&gt;
-                    &lt;li&gt;Machine Learning Systems&lt;/li&gt;
-                    &lt;li&gt;Large Model Training&lt;/li&gt;
-                    &lt;li&gt;Heterogeneous Clusters&lt;/li&gt;
-                    &lt;li&gt;Quantization &amp; Compression&lt;/li&gt;
-                    &lt;li&gt;Domestic Chip Adaptation&lt;/li&gt;
-                    &lt;li&gt;Standardization&lt;/li&gt;
-                &lt;/ul&gt;
-            &lt;/div&gt;
-        &lt;/section&gt;
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -604,6 +588,7 @@
                 <li><a href="#contributions">Contributions</a></li>
                 <li><a href="#awards">Awards</a></li>
                 <li><a href="#publications">Publications</a></li>
+                <li><a href="patents.html">Patents</a></li>
             </ul>
         </div>
     </nav>
@@ -612,7 +597,7 @@
         <section id="about">
             <h2>About Me</h2>
             <div class="bio">
-                <p>My research focuses on distributed computing theory and machine learning systems. I have published over 40 papers in top conferences and journals, been granted more than 40 invention patents, and led the release of 3 ITU international standards. My work has received the World Internet Conference Leading Science and Technology Award, Zhejiang Provincial Science and Technology Progress Award (First and Second Class), and has achieved significant application results in the construction of domestic AI computing clusters.</p>
+                <p>My research focuses on distributed computing theory and machine learning systems. I have published over 40 papers in top conferences and journals and led the release of 3 ITU international standards. I am a named inventor on <a href="patents.html" style="color: var(--primary-color);">49 granted patents</a> in China and the United States. My work has received the World Internet Conference Leading Science and Technology Award, Zhejiang Provincial Science and Technology Progress Award (First and Second Class), and has achieved significant application results in the construction of domestic AI computing clusters.</p>
             </div>
 
 
@@ -858,7 +843,8 @@
             }
             views = parseInt(views) + 1;
             localStorage.setItem('pageViews', views);
-            document.getElementById('pageViews').textContent = views.toLocaleString();
+            const counter = document.getElementById('pageViews');
+            if (counter) counter.textContent = views.toLocaleString();
         }
         updatePageViews();
     </script>

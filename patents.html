@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Granted Patents | Fei Yang</title>
+    <meta name="description" content="Granted patents listing Fei Yang as an inventor, with inventors, grant dates and links to the Chinese and US patent records.">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font: 16px/1.6 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; color: #1f2937; }
+        main { max-width: 900px; padding: 32px 20px 60px; margin: auto; }
+        a { color: #1d4ed8; text-decoration: none; }
+        a:hover { text-decoration: underline; text-underline-offset: 3px; }
+        a:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+        h1 { font-size: clamp(28px, 5vw, 34px); line-height: 1.25; margin: 22px 0 8px; }
+        p { margin: 0; }
+        header p, footer, .authors, .meta, #count { color: #526075; }
+        header a, .meta, footer, #count { font-size: 14px; }
+        .search { margin: 24px 0 14px; }
+        input[type=search] { width: 100%; padding: 11px 14px; font: inherit; color: inherit; border: 1px solid #cbd5e1; border-radius: 8px; }
+        .filters, .meta, .bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+        .bar { justify-content: space-between; }
+        .filters { gap: 8px; }
+        button { font-weight: 500; line-height: 1.5; font-family: inherit; font-size: 14px; color: #374151; background: white; border: 1px solid #cbd5e1; padding: 9px 14px; border-radius: 6px; cursor: pointer; }
+        button:hover { background: #eff6ff; }
+        button[aria-pressed=true] { background: #2563eb; color: white; border-color: #2563eb; }
+        label { display: inline-flex; gap: 7px; align-items: center; font-size: 14px; cursor: pointer; padding: 6px 0; }
+        input[type=checkbox] { width: 17px; height: 17px; accent-color: #2563eb; margin: 0; }
+        h2 { font-size: 23px; color: #2563eb; margin: 30px 0 4px; border-bottom: 2px solid #2563eb; padding-bottom: 6px; }
+        article { border-bottom: 1px solid #e5e7eb; padding: 18px 0; }
+        article:last-child { border-bottom: 0; }
+        h3 { margin: 6px 0 2px; line-height: 1.5; font-size: 17px; font-weight: 600; }
+        .meta { font-variant-numeric: tabular-nums; }
+        .meta a { font-weight: 600; }
+        time { margin-left: auto; }
+        .title { color: #374151; font-size: 15px; }
+        .authors { font-size: 14px; margin-top: 5px; }
+        strong { color: #172554; }
+        .first { color: #065f46; background: #e6f7f0; border-radius: 4px; padding: 2px 7px; font-size: 12px; font-weight: 600; }
+        footer { padding-top: 26px; margin-top: 25px; border-top: 1px solid #e5e7eb; }
+        footer a { display: inline-block; margin-top: 12px; }
+        #empty { margin-top: 32px; }
+        [hidden] { display: none !important; }
+        @media(max-width: 520px) {
+            main { padding: 20px 16px 36px; }
+            .meta { gap: 5px 10px; font-size: 13px; }
+            .first { order: 1; }
+            h3 { font-size: 16px; }
+        }
+        @media print { .controls, header a, footer a { display: none; } article { break-inside: avoid; } }
+    </style>
+</head>
+<body>
+<main>
+    <header id="top">
+        <a href="index.html">← Fei Yang · Homepage</a>
+        <h1>Granted Patents</h1>
+        <p>47 grants in China and 2 in the United States. I am listed first on 6 patents.</p>
+    </header>
+    <div class="controls" hidden>
+        <div class="search">
+            <input type="search" id="query" aria-label="Search patents in English or Chinese" placeholder="Search by title, inventor or patent number">
+        </div>
+        <div class="bar">
+            <div class="filters" role="group" aria-label="Country">
+                <button type="button" data-country="all" aria-pressed="true">All</button>
+                <button type="button" data-country="CN" aria-pressed="false">China</button>
+                <button type="button" data-country="US" aria-pressed="false">United States</button>
+            </div>
+            <label><input type="checkbox" id="first">First inventor only</label>
+            <span role="status" id="count"></span>
+        </div>
+        <div id="empty" hidden>No matching patents. <button type="button" id="reset">Clear filters</button></div>
+    </div>
+    <section aria-labelledby="year-2026">
+        <h2 id="year-2026">2026</h2>
+        <article id="CN117911712B" data-country="CN" data-rank="2" data-application="CN202410056442.1">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117911712B/zh">CN117911712B ↗</a>
+                <time datetime="2026-11-24">2026-11-24</time>
+            </div>
+            <h3>Feature extraction methods and devices</h3>
+            <p class="title" lang="zh-CN">一种特征提取方法、装置、存储介质及电子设备</p>
+            <p class="authors"><span lang="zh-CN">陈云川、<strong>杨非</strong>、陈思、王海平、王智君、潘爱民</span></p>
+        </article>
+        <article id="CN122862227B" data-country="CN" data-rank="6" data-application="CN202611331658.X">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN122862227B/zh">CN122862227B ↗</a>
+                <time datetime="2026-11-20">2026-11-20</time>
+            </div>
+            <h3>Distributed cache system for large-scale training</h3>
+            <p class="title" lang="zh-CN">面向大规模训练的分布式缓存系统及方法</p>
+            <p class="authors"><span lang="zh-CN">曾令仿、朱春节、余波、李勇、徐鹏、<strong>杨非</strong>、高翔</span></p>
+        </article>
+        <article id="CN121543742B" data-country="CN" data-rank="6" data-application="CN202610052309.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN121543742B/zh">CN121543742B ↗</a> <a href="https://patentimages.storage.googleapis.com/79/8a/61/afda883a2403d0/CN121543742B.pdf" aria-label="Grant PDF for CN121543742B">PDF</a>
+                <time datetime="2026-09-15">2026-09-15</time>
+            </div>
+            <h3>Training mixture-of-experts models with adaptive load balancing</h3>
+            <p class="title" lang="zh-CN">自适应负载均衡的混合专家模型训练方法、系统</p>
+            <p class="authors"><span lang="zh-CN">王雨旸、王原原、唐娜娜、潘淑、王责越、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN121189524B" data-country="CN" data-rank="4" data-application="CN202511736504.4">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN121189524B/zh">CN121189524B ↗</a>
+                <time datetime="2026-02-27">2026-02-27</time>
+            </div>
+            <h3>Adjusting the configuration of a model training system</h3>
+            <p class="title" lang="zh-CN">一种模型训练系统的配置调整方法</p>
+            <p class="authors"><span lang="zh-CN">唐哲、陈升、张卫星、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN120874971B" data-country="CN" data-rank="5" data-application="CN202511367686.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN120874971B/zh">CN120874971B ↗</a>
+                <time datetime="2026-02-27">2026-02-27</time>
+            </div>
+            <h3>Optimizing module-level training strategies for large models on heterogeneous clusters</h3>
+            <p class="title" lang="zh-CN">面向异构集群的大模型模块级训练策略优化方法、装置及计算机设备</p>
+            <p class="authors"><span lang="zh-CN">王原原、王雨旸、唐娜娜、王责越、<strong>杨非</strong>、潘淑</span></p>
+        </article>
+    </section>
+    <section aria-labelledby="year-2025">
+        <h2 id="year-2025">2025</h2>
+        <article id="CN120723469B" data-country="CN" data-rank="6" data-application="CN202511165046.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN120723469B/zh">CN120723469B ↗</a> <a href="https://patentimages.storage.googleapis.com/96/86/65/1a86c98100c5b1/CN120723469B.pdf" aria-label="Grant PDF for CN120723469B">PDF</a>
+                <time datetime="2025-12-09">2025-12-09</time>
+            </div>
+            <h3>Resource allocation for heterogeneous clusters</h3>
+            <p class="title" lang="zh-CN">面向异构集群的资源分配方法、装置和存储介质</p>
+            <p class="authors"><span lang="zh-CN">唐娜娜、王原原、王雨旸、王责越、潘淑、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN114708482B" data-country="CN" data-rank="4" data-application="CN202210174254.X">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114708482B/zh">CN114708482B ↗</a> <a href="https://patentimages.storage.googleapis.com/37/68/9a/603f5cfd6a77f8/CN114708482B.pdf" aria-label="Grant PDF for CN114708482B">PDF</a>
+                <time datetime="2025-11-25">2025-11-25</time>
+            </div>
+            <h3>Topological map scene recognition using density filtering and landmark saliency</h3>
+            <p class="title" lang="zh-CN">基于密度滤波和地标显著性的拓扑图场景识别方法及装置</p>
+            <p class="authors"><span lang="zh-CN">张云洲、刘英达、秦操、<strong>杨非</strong>、杜承垚</span></p>
+        </article>
+        <article id="CN120430388B" data-country="CN" data-rank="7" data-application="CN202510939806.5">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN120430388B/zh">CN120430388B ↗</a>
+                <time datetime="2025-09-26">2025-09-26</time>
+            </div>
+            <h3>Model training on heterogeneous clusters</h3>
+            <p class="title" lang="zh-CN">一种用于异构集群的模型训练方法、装置、介质及设备</p>
+            <p class="authors"><span lang="zh-CN">陈群、蔡润泽、李海燕、唐哲、张卫星、崔鑫、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN120353601B" data-country="CN" data-rank="5" data-application="CN202510788730.0">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN120353601B/zh">CN120353601B ↗</a> <a href="https://patentimages.storage.googleapis.com/1d/15/a5/279cee6dc0be92/CN120353601B.pdf" aria-label="Grant PDF for CN120353601B">PDF</a>
+                <time datetime="2025-09-16">2025-09-16</time>
+            </div>
+            <h3>Parallel execution of large models on clusters</h3>
+            <p class="title" lang="zh-CN">一种面向集群的大模型并行方法、装置和电子装置</p>
+            <p class="authors"><span lang="zh-CN">王原原、俞鼎鼎、唐娜娜、王雨旸、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN120086097B" data-country="CN" data-rank="7" data-application="CN202510571851.X">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN120086097B/zh">CN120086097B ↗</a>
+                <time datetime="2025-08-05">2025-08-05</time>
+            </div>
+            <h3>Monitoring large model training on heterogeneous clusters</h3>
+            <p class="title" lang="zh-CN">异构集群的大模型训练的监控方法以及电子设备</p>
+            <p class="authors"><span lang="zh-CN">唐哲、蔡润泽、张卫星、李海燕、陈群、崔鑫、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN114049541B" data-country="CN" data-rank="4" data-application="CN202111000756.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114049541B/zh">CN114049541B ↗</a> <a href="https://patentimages.storage.googleapis.com/0a/52/79/790ab07a1adc67/CN114049541B.pdf" aria-label="Grant PDF for CN114049541B">PDF</a>
+                <time datetime="2025-05-30">2025-05-30</time>
+            </div>
+            <h3>Visual scene recognition through structured feature disentanglement and knowledge transfer</h3>
+            <p class="title" lang="zh-CN">基于结构化信息特征解耦与知识迁移的视觉场景识别方法</p>
+            <p class="authors"><span lang="zh-CN">张云洲、秦操、刘英达、<strong>杨非</strong>、杜承垚</span></p>
+        </article>
+        <article id="CN114331940B" data-country="CN" data-rank="2" data-application="CN202111677658.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114331940B/zh">CN114331940B ↗</a> <a href="https://patentimages.storage.googleapis.com/42/7f/61/c5ce3e6c87ea09/CN114331940B.pdf" aria-label="Grant PDF for CN114331940B">PDF</a>
+                <time datetime="2025-05-23">2025-05-23</time>
+            </div>
+            <h3>Hyperspectral fusion with local and nonlocal manifolds and a truncation operator</h3>
+            <p class="title" lang="zh-CN">联合局部非局部流形和截断算子的高光谱融合方法及装置</p>
+            <p class="authors"><span lang="zh-CN">傅家庆、<strong>杨非</strong>、蒋嘉伟、郑建炜、徐楚天、陆陈昊、赵颖、王一张</span></p>
+        </article>
+        <article id="CN114022703B" data-country="CN" data-rank="1" data-application="CN202111248733.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114022703B/zh">CN114022703B ↗</a> <a href="https://patentimages.storage.googleapis.com/c0/70/de/16f93e8b696ffb/CN114022703B.pdf" aria-label="Grant PDF for CN114022703B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2025-04-04">2025-04-04</time>
+            </div>
+            <h3>Efficient fine-grained vehicle recognition using deep learning</h3>
+            <p class="title" lang="zh-CN">一种基于深度学习的高效车辆细粒度识别方法</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、叶娇娇、高飞、陆陈昊、鲍虎军、华炜</span></p>
+        </article>
+    </section>
+    <section aria-labelledby="year-2024">
+        <h2 id="year-2024">2024</h2>
+        <article id="CN113673242B" data-country="CN" data-rank="5" data-application="CN202110960433.1">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113673242B/zh">CN113673242B ↗</a> <a href="https://patentimages.storage.googleapis.com/58/73/fe/a1c6b16d815d8d/CN113673242B.pdf" aria-label="Grant PDF for CN113673242B">PDF</a>
+                <time datetime="2024-10-15">2024-10-15</time>
+            </div>
+            <h3>Text classification using nearest neighbors and contrastive learning</h3>
+            <p class="title" lang="zh-CN">一种基于K邻近结点算法和对比学习的文本分类方法</p>
+            <p class="authors"><span lang="zh-CN">邱锡鹏、宋德敏、李林阳、傅家庆、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN117573359B" data-country="CN" data-rank="3" data-application="CN202311604252.0">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117573359B/zh">CN117573359B ↗</a> <a href="https://patentimages.storage.googleapis.com/87/60/a2/d277dc2af75d3c/CN117573359B.pdf" aria-label="Grant PDF for CN117573359B">PDF</a>
+                <time datetime="2024-07-12">2024-07-12</time>
+            </div>
+            <h3>Managing computing frameworks on heterogeneous clusters</h3>
+            <p class="title" lang="zh-CN">一种基于异构集群的计算框架管理系统及方法</p>
+            <p class="authors"><span lang="zh-CN">傅科杰、宋全恒、<strong>杨非</strong></span></p>
+        </article>
+        <article id="CN117555644B" data-country="CN" data-rank="2" data-application="CN202410043653.1">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117555644B/zh">CN117555644B ↗</a> <a href="https://patentimages.storage.googleapis.com/11/df/69/03fea462770d78/CN117555644B.pdf" aria-label="Grant PDF for CN117555644B">PDF</a>
+                <time datetime="2024-04-30">2024-04-30</time>
+            </div>
+            <h3>Building web interfaces through natural language interaction</h3>
+            <p class="title" lang="zh-CN">一种基于自然语言交互的前端页面构建方法及装置</p>
+            <p class="authors"><span lang="zh-CN">崔鑫、<strong>杨非</strong>、邱鹏、陈晓耀、沈盼、聂旗</span></p>
+        </article>
+        <article id="CN113673241B" data-country="CN" data-rank="5" data-application="CN202110885791.0">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113673241B/zh">CN113673241B ↗</a> <a href="https://patentimages.storage.googleapis.com/c4/a8/4d/55065026a9b620/CN113673241B.pdf" aria-label="Grant PDF for CN113673241B">PDF</a>
+                <time datetime="2024-04-09">2024-04-09</time>
+            </div>
+            <h3>Text summarization through example-based learning</h3>
+            <p class="title" lang="zh-CN">一种基于范例学习的文本摘要生成框架系统及方法</p>
+            <p class="authors"><span lang="zh-CN">邱锡鹏、安晨鑫、钟鸣、耿志超、<strong>杨非</strong>、俞再亮</span></p>
+        </article>
+        <article id="CN114021629B" data-country="CN" data-rank="3" data-application="CN202111248749.4">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114021629B/zh">CN114021629B ↗</a> <a href="https://patentimages.storage.googleapis.com/6e/cf/4c/0f2986a9cb489c/CN114021629B.pdf" aria-label="Grant PDF for CN114021629B">PDF</a>
+                <time datetime="2024-04-05">2024-04-05</time>
+            </div>
+            <h3>Extracting vehicle movement patterns with mean dynamic time warping</h3>
+            <p class="title" lang="zh-CN">一种基于均值动态时间规整的车辆轨迹运动模式提取方法</p>
+            <p class="authors"><span lang="zh-CN">鲍虎军、华炜、<strong>杨非</strong>、叶娇娇、杜承垚、高飞</span></p>
+        </article>
+        <article id="US11941532B2" data-country="US" data-rank="4" data-application="US17/726,563">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/US11941532B2/en">US11941532B2 ↗</a> <a href="https://patentimages.storage.googleapis.com/cc/0d/14/37ffdbb3d18b2a/US11941532.pdf" aria-label="Grant PDF for US11941532B2">PDF</a>
+                <time datetime="2024-03-26">2024-03-26</time>
+            </div>
+            <h3>Method for adapting deep learning framework to hardware device based on unified backend engine</h3>
+            <p class="authors">Hongsheng Wang, Wei Hua, Hujun Bao, <strong>Fei Yang</strong></p>
+        </article>
+        <article id="CN117112145B" data-country="CN" data-rank="1" data-application="CN202311336127.6">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117112145B/zh">CN117112145B ↗</a> <a href="https://patentimages.storage.googleapis.com/05/43/41/847d108b7495d5/CN117112145B.pdf" aria-label="Grant PDF for CN117112145B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2024-02-13">2024-02-13</time>
+            </div>
+            <h3>Allocating models for training</h3>
+            <p class="title" lang="zh-CN">训练模型分配方法、装置、计算机设备和存储介质</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、彭爽、孙柠、汪芳羽、谈科、潘爱民</span></p>
+        </article>
+        <article id="CN117093871B" data-country="CN" data-rank="2" data-application="CN202311335992.9">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117093871B/zh">CN117093871B ↗</a> <a href="https://patentimages.storage.googleapis.com/bf/da/24/84b7afacb96a41/CN117093871B.pdf" aria-label="Grant PDF for CN117093871B">PDF</a>
+                <time datetime="2024-02-13">2024-02-13</time>
+            </div>
+            <h3>Evaluating distributed deep learning training</h3>
+            <p class="title" lang="zh-CN">一种面向深度学习分布式训练测评方法和系统</p>
+            <p class="authors"><span lang="zh-CN">汪芳羽、<strong>杨非</strong>、卢政先、潘爱民</span></p>
+        </article>
+        <article id="CN117075930B" data-country="CN" data-rank="2" data-application="CN202311344160.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117075930B/zh">CN117075930B ↗</a> <a href="https://patentimages.storage.googleapis.com/da/17/09/a45359d0b62220/CN117075930B.pdf" aria-label="Grant PDF for CN117075930B">PDF</a>
+                <time datetime="2024-01-26">2024-01-26</time>
+            </div>
+            <h3>Computing framework management</h3>
+            <p class="title" lang="zh-CN">一种计算框架管理系统</p>
+            <p class="authors"><span lang="zh-CN">宋全恒、<strong>杨非</strong>、傅科杰</span></p>
+        </article>
+        <article id="CN117037913B" data-country="CN" data-rank="2" data-application="CN202311285979.7">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117037913B/zh">CN117037913B ↗</a> <a href="https://patentimages.storage.googleapis.com/a5/b5/10/29d6c76bbd7974/CN117037913B.pdf" aria-label="Grant PDF for CN117037913B">PDF</a>
+                <time datetime="2024-01-26">2024-01-26</time>
+            </div>
+            <h3>Multiple sequence alignment for proteins</h3>
+            <p class="title" lang="zh-CN">一种蛋白质多序列比对方法、装置、存储介质及电子设备</p>
+            <p class="authors"><span lang="zh-CN">彭爽、<strong>杨非</strong>、孙柠、潘爱民</span></p>
+        </article>
+        <article id="CN117093352B" data-country="CN" data-rank="2" data-application="CN202311328291.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117093352B/zh">CN117093352B ↗</a> <a href="https://patentimages.storage.googleapis.com/76/ed/31/4bfb7a294716d0/CN117093352B.pdf" aria-label="Grant PDF for CN117093352B">PDF</a>
+                <time datetime="2024-01-09">2024-01-09</time>
+            </div>
+            <h3>Template-based job scheduling for compute clusters</h3>
+            <p class="title" lang="zh-CN">基于模板的计算集群作业调度系统及方法、装置</p>
+            <p class="authors"><span lang="zh-CN">宋全恒、<strong>杨非</strong>、傅科杰、田晓雪、潘爱民</span></p>
+        </article>
+        <article id="CN117032739B" data-country="CN" data-rank="2" data-application="CN202311285993.7">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN117032739B/zh">CN117032739B ↗</a> <a href="https://patentimages.storage.googleapis.com/56/f7/9c/2b754a6fa3ad81/CN117032739B.pdf" aria-label="Grant PDF for CN117032739B">PDF</a>
+                <time datetime="2024-01-09">2024-01-09</time>
+            </div>
+            <h3>Generating system images</h3>
+            <p class="title" lang="zh-CN">一种镜像生成的方法、系统、存储介质及电子设备</p>
+            <p class="authors"><span lang="zh-CN">宋全恒、<strong>杨非</strong>、梅哲炜、潘爱民</span></p>
+        </article>
+        <article id="CN116821778B" data-country="CN" data-rank="3" data-application="CN202311103044.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116821778B/zh">CN116821778B ↗</a> <a href="https://patentimages.storage.googleapis.com/a0/27/51/0ca591f6738cf0/CN116821778B.pdf" aria-label="Grant PDF for CN116821778B">PDF</a>
+                <time datetime="2024-01-09">2024-01-09</time>
+            </div>
+            <h3>Gait recognition using Wi-Fi signals</h3>
+            <p class="title" lang="zh-CN">一种基于WIFI信号的步态识别方法、装置和可读存储介质</p>
+            <p class="authors"><span lang="zh-CN">陈升、潘爱民、<strong>杨非</strong>、梅哲炜、李振廷</span></p>
+        </article>
+    </section>
+    <section aria-labelledby="year-2023">
+        <h2 id="year-2023">2023</h2>
+        <article id="CN116501474B" data-country="CN" data-rank="1" data-application="CN202310676088.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116501474B/zh">CN116501474B ↗</a> <a href="https://patentimages.storage.googleapis.com/15/c2/81/2c67bc00096469/CN116501474B.pdf" aria-label="Grant PDF for CN116501474B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2023-09-22">2023-09-22</time>
+            </div>
+            <h3>Batch processing of homogeneous tasks</h3>
+            <p class="title" lang="zh-CN">一种批量同质任务的处理系统、方法以及装置</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、宋全恒、杨清霖、潘爱民</span></p>
+        </article>
+        <article id="CN116151137B" data-country="CN" data-rank="4" data-application="CN202310448224.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116151137B/zh">CN116151137B ↗</a> <a href="https://patentimages.storage.googleapis.com/dc/7f/61/02133679301ea3/CN116151137B.pdf" aria-label="Grant PDF for CN116151137B">PDF</a>
+                <time datetime="2023-07-28">2023-07-28</time>
+            </div>
+            <h3>A simulation system and method</h3>
+            <p class="title" lang="zh-CN">一种仿真系统、方法及装置</p>
+            <p class="authors"><span lang="zh-CN">张卫星、蒋纪琼、祝天健、<strong>杨非</strong>、潘爱民</span></p>
+        </article>
+        <article id="CN116153389B" data-country="CN" data-rank="2" data-application="CN202310431440.1">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116153389B/zh">CN116153389B ↗</a> <a href="https://patentimages.storage.googleapis.com/44/50/5e/80ba753c4393ba/CN116153389B.pdf" aria-label="Grant PDF for CN116153389B">PDF</a>
+                <time datetime="2023-07-18">2023-07-18</time>
+            </div>
+            <h3>Quantization of protein language models</h3>
+            <p class="title" lang="zh-CN">蛋白质语言模型的量化方法、装置、设备和存储介质</p>
+            <p class="authors"><span lang="zh-CN">彭爽、<strong>杨非</strong>、张逸、孙柠</span></p>
+        </article>
+        <article id="CN116151355B" data-country="CN" data-rank="4" data-application="CN202310422202.4">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116151355B/zh">CN116151355B ↗</a> <a href="https://patentimages.storage.googleapis.com/9d/35/fc/aa613b0e660294/CN116151355B.pdf" aria-label="Grant PDF for CN116151355B">PDF</a>
+                <time datetime="2023-07-11">2023-07-11</time>
+            </div>
+            <h3>Model training and task execution</h3>
+            <p class="title" lang="zh-CN">一种模型训练和业务执行的方法、装置、介质及设备</p>
+            <p class="authors"><span lang="zh-CN">陆陈昊、邱鹏、王一张、<strong>杨非</strong>、潘淑、唐娜娜、王娅静</span></p>
+        </article>
+        <article id="CN116150380B" data-country="CN" data-rank="2" data-application="CN202310413634.9">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN116150380B/zh">CN116150380B ↗</a> <a href="https://patentimages.storage.googleapis.com/63/6e/e8/f24ef001da07bf/CN116150380B.pdf" aria-label="Grant PDF for CN116150380B">PDF</a>
+                <time datetime="2023-06-27">2023-06-27</time>
+            </div>
+            <h3>Text matching</h3>
+            <p class="title" lang="zh-CN">一种文本匹配方法、装置、存储介质及设备</p>
+            <p class="authors"><span lang="zh-CN">王一张、<strong>杨非</strong>、邱鹏、陆陈昊、候星甫、王智明、崔鑫</span></p>
+        </article>
+        <article id="CN115908955B" data-country="CN" data-rank="3" data-application="CN202310202396.7">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN115908955B/zh">CN115908955B ↗</a> <a href="https://patentimages.storage.googleapis.com/13/e0/89/47720d8aa0fced/CN115908955B.pdf" aria-label="Grant PDF for CN115908955B">PDF</a>
+                <time datetime="2023-06-20">2023-06-20</time>
+            </div>
+            <h3>Few-shot bird classification through gradient distillation</h3>
+            <p class="title" lang="zh-CN">基于梯度蒸馏的少样本学习的鸟类分类系统、方法与装置</p>
+            <p class="authors"><span lang="zh-CN">苏慧、鲍虎军、<strong>杨非</strong>、程乐超、宋明黎</span></p>
+        </article>
+    </section>
+    <section aria-labelledby="year-2022">
+        <h2 id="year-2022">2022</h2>
+        <article id="CN115080748B" data-country="CN" data-rank="2" data-application="CN202210980591.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN115080748B/zh">CN115080748B ↗</a> <a href="https://patentimages.storage.googleapis.com/94/c6/0e/46310f4668a6fc/CN115080748B.pdf" aria-label="Grant PDF for CN115080748B">PDF</a>
+                <time datetime="2022-11-11">2022-11-11</time>
+            </div>
+            <h3>Weakly supervised text classification with noisy labels</h3>
+            <p class="title" lang="zh-CN">一种基于带噪标签学习的弱监督文本分类方法和装置</p>
+            <p class="authors"><span lang="zh-CN">陈岱渊、<strong>杨非</strong>、钟昊文、杨羿、张奕鹏</span></p>
+        </article>
+        <article id="CN115080750B" data-country="CN" data-rank="1" data-application="CN202210980846.0">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN115080750B/zh">CN115080750B ↗</a> <a href="https://patentimages.storage.googleapis.com/b5/cf/a6/6a533390a3b441/CN115080750B.pdf" aria-label="Grant PDF for CN115080750B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2022-11-08">2022-11-08</time>
+            </div>
+            <h3>Weakly supervised text classification with fused prompt sequences</h3>
+            <p class="title" lang="zh-CN">基于融合提示序列的弱监督文本分类方法、系统和装置</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、陈岱渊、杨羿、钟昊文</span></p>
+        </article>
+        <article id="CN115080749B" data-country="CN" data-rank="2" data-application="CN202210980845.6">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN115080749B/zh">CN115080749B ↗</a> <a href="https://patentimages.storage.googleapis.com/dc/cf/c3/29da703373d039/CN115080749B.pdf" aria-label="Grant PDF for CN115080749B">PDF</a>
+                <time datetime="2022-11-08">2022-11-08</time>
+            </div>
+            <h3>Weakly supervised text classification with self-supervised training</h3>
+            <p class="title" lang="zh-CN">一种基于自监督训练的弱监督文本分类方法、系统和装置</p>
+            <p class="authors"><span lang="zh-CN">陈岱渊、<strong>杨非</strong>、钟昊文、杨羿</span></p>
+        </article>
+        <article id="CN114647732B" data-country="CN" data-rank="2" data-application="CN202210559452.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114647732B/zh">CN114647732B ↗</a> <a href="https://patentimages.storage.googleapis.com/b7/ff/3d/0845d30de3ce97/CN114647732B.pdf" aria-label="Grant PDF for CN114647732B">PDF</a>
+                <time datetime="2022-09-06">2022-09-06</time>
+            </div>
+            <h3>A system for weakly supervised text classification</h3>
+            <p class="title" lang="zh-CN">一种面向弱监督文本分类系统、方法和装置</p>
+            <p class="authors"><span lang="zh-CN">陈岱渊、<strong>杨非</strong>、钟昊文、杨羿、华炜</span></p>
+        </article>
+        <article id="CN114494981B" data-country="CN" data-rank="4" data-application="CN202210357179.0">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114494981B/zh">CN114494981B ↗</a> <a href="https://patentimages.storage.googleapis.com/81/f4/cb/da509cc10bd736/CN114494981B.pdf" aria-label="Grant PDF for CN114494981B">PDF</a>
+                <time datetime="2022-08-05">2022-08-05</time>
+            </div>
+            <h3>Action video classification with multilevel motion modeling</h3>
+            <p class="title" lang="zh-CN">一种基于多层次运动建模的动作视频分类方法及系统</p>
+            <p class="authors"><span lang="zh-CN">卢修生、鲍虎军、程乐超、<strong>杨非</strong>、宋明黎</span></p>
+        </article>
+        <article id="CN114419524B" data-country="CN" data-rank="4" data-application="CN202210316304.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114419524B/zh">CN114419524B ↗</a> <a href="https://patentimages.storage.googleapis.com/bf/fd/83/61f426597ae930/CN114419524B.pdf" aria-label="Grant PDF for CN114419524B">PDF</a>
+                <time datetime="2022-08-05">2022-08-05</time>
+            </div>
+            <h3>Video classification with pseudo-optical flow</h3>
+            <p class="title" lang="zh-CN">一种基于伪光流辅助的视频分类方法及系统</p>
+            <p class="authors"><span lang="zh-CN">卢修生、鲍虎军、程乐超、<strong>杨非</strong>、宋明黎</span></p>
+        </article>
+        <article id="CN114119426B" data-country="CN" data-rank="2" data-application="CN202210090686.2">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114119426B/zh">CN114119426B ↗</a> <a href="https://patentimages.storage.googleapis.com/4d/ad/98/b0c73b0205565e/CN114119426B.pdf" aria-label="Grant PDF for CN114119426B">PDF</a>
+                <time datetime="2022-07-01">2022-07-01</time>
+            </div>
+            <h3>Image reconstruction with nonlocal low-rank transforms and fully connected tensor decomposition</h3>
+            <p class="title" lang="zh-CN">非局部低秩转换域与全连接张量分解图像重构方法及装置</p>
+            <p class="authors"><span lang="zh-CN">鲍虎军、<strong>杨非</strong>、华炜、秦梦洁、傅家庆、郑建炜</span></p>
+        </article>
+        <article id="CN114332544B" data-country="CN" data-rank="3" data-application="CN202210244194.4">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114332544B/zh">CN114332544B ↗</a> <a href="https://patentimages.storage.googleapis.com/39/ab/12/4406dbededfd46/CN114332544B.pdf" aria-label="Grant PDF for CN114332544B">PDF</a>
+                <time datetime="2022-06-07">2022-06-07</time>
+            </div>
+            <h3>Fine-grained image classification using image block scores</h3>
+            <p class="title" lang="zh-CN">一种基于图像块评分的细粒度图像分类方法和装置</p>
+            <p class="authors"><span lang="zh-CN">苏慧、程乐超、<strong>杨非</strong>、鲍虎军、宋明黎</span></p>
+        </article>
+        <article id="CN113191385B" data-country="CN" data-rank="4" data-application="CN202110318366.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113191385B/zh">CN113191385B ↗</a> <a href="https://patentimages.storage.googleapis.com/7e/57/fb/01465650e9edca/CN113191385B.pdf" aria-label="Grant PDF for CN113191385B">PDF</a>
+                <time datetime="2022-06-03">2022-06-03</time>
+            </div>
+            <h3>Automatic image classification and annotation without access to pretraining labels</h3>
+            <p class="title" lang="zh-CN">一种基于预训练标注数据不可知的图像分类自动标注方法</p>
+            <p class="authors"><span lang="zh-CN">钟昊文、陈岱渊、单海军、<strong>杨非</strong>、傅家庆、俞再亮</span></p>
+        </article>
+        <article id="US11341326B2" data-country="US" data-rank="3" data-application="US17/483,805">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/US11341326B2/en">US11341326B2 ↗</a> <a href="https://patentimages.storage.googleapis.com/9b/af/0e/8a7446f6d7321b/US11341326.pdf" aria-label="Grant PDF for US11341326B2">PDF</a>
+                <time datetime="2022-05-24">2022-05-24</time>
+            </div>
+            <h3>Compression method and platform of pre-training language model based on knowledge distillation</h3>
+            <p class="authors">Hongsheng Wang, Haijun Shan, <strong>Fei Yang</strong></p>
+        </article>
+        <article id="CN114218929B" data-country="CN" data-rank="2" data-application="CN202210159700.X">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN114218929B/zh">CN114218929B ↗</a> <a href="https://patentimages.storage.googleapis.com/7a/95/3e/2a33b044bd05d0/CN114218929B.pdf" aria-label="Grant PDF for CN114218929B">PDF</a>
+                <time datetime="2022-05-17">2022-05-17</time>
+            </div>
+            <h3>Cross-platform operator development through primitive operator fusion</h3>
+            <p class="title" lang="zh-CN">一种基于元算子融合的多平台算子智能化开发系统及方法</p>
+            <p class="authors"><span lang="zh-CN">石永涛、<strong>杨非</strong>、黄振华、华炜、鲍虎军</span></p>
+        </article>
+        <article id="CN113918507B" data-country="CN" data-rank="2" data-application="CN202111497148.7">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113918507B/zh">CN113918507B ↗</a> <a href="https://patentimages.storage.googleapis.com/c6/43/25/d314e4928b5c0a/CN113918507B.pdf" aria-label="Grant PDF for CN113918507B">PDF</a>
+                <time datetime="2022-04-08">2022-04-08</time>
+            </div>
+            <h3>Adapting a deep learning framework to AI accelerators</h3>
+            <p class="title" lang="zh-CN">一种深度学习框架适配AI加速芯片的方法和装置</p>
+            <p class="authors"><span lang="zh-CN">王拓、<strong>杨非</strong>、黄振华、鲍虎军、华炜</span></p>
+        </article>
+        <article id="CN113824802B" data-country="CN" data-rank="1" data-application="CN202111398769.X">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113824802B/zh">CN113824802B ↗</a> <a href="https://patentimages.storage.googleapis.com/1d/db/e1/6efea9116582ae/CN113824802B.pdf" aria-label="Grant PDF for CN113824802B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2022-04-01">2022-04-01</time>
+            </div>
+            <h3>Decentralized distributed training topology</h3>
+            <p class="title" lang="zh-CN">一种去中心化分布式训练拓扑结构、训练系统及方法</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、陈岱渊、石永涛、华炜、鲍虎军</span></p>
+        </article>
+        <article id="CN113836386B" data-country="CN" data-rank="1" data-application="CN202111410689.1">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113836386B/zh">CN113836386B ↗</a> <a href="https://patentimages.storage.googleapis.com/ca/f5/f9/289a9f390d3cc7/CN113836386B.pdf" aria-label="Grant PDF for CN113836386B">PDF</a> <span class="first">First inventor</span>
+                <time datetime="2022-03-25">2022-03-25</time>
+            </div>
+            <h3>Constructing a search space for parallel execution strategies</h3>
+            <p class="title" lang="zh-CN">一种并行模式搜索空间构造系统和方法</p>
+            <p class="authors"><span lang="zh-CN"><strong>杨非</strong>、陈岱渊、华炜、鲍虎军、钟昊文</span></p>
+        </article>
+        <article id="CN113918351B" data-country="CN" data-rank="4" data-application="CN202111487478.8">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113918351B/zh">CN113918351B ↗</a> <a href="https://patentimages.storage.googleapis.com/a4/dd/c7/36932de80de530/CN113918351B.pdf" aria-label="Grant PDF for CN113918351B">PDF</a>
+                <time datetime="2022-03-11">2022-03-11</time>
+            </div>
+            <h3>Distributed training within an AI accelerator card</h3>
+            <p class="title" lang="zh-CN">深度学习框架与AI加速卡片内分布式训练适配方法和装置</p>
+            <p class="authors"><span lang="zh-CN">王宏升、华炜、颊维强、<strong>杨非</strong>、王拓、鲍虎军</span></p>
+        </article>
+        <article id="CN113835695B" data-country="CN" data-rank="2" data-application="CN202111408005.4">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN113835695B/zh">CN113835695B ↗</a> <a href="https://patentimages.storage.googleapis.com/43/d2/85/9e86c8d8e58d26/CN113835695B.pdf" aria-label="Grant PDF for CN113835695B">PDF</a>
+                <time datetime="2022-02-18">2022-02-18</time>
+            </div>
+            <h3>Adapting deep learning frameworks to hardware through a unified backend</h3>
+            <p class="title" lang="zh-CN">基于统一后端引擎的深度学习框架与硬件设备适配方法</p>
+            <p class="authors"><span lang="zh-CN">王宏升、<strong>杨非</strong>、华炜、鲍虎军</span></p>
+        </article>
+    </section>
+    <section aria-labelledby="year-2021">
+        <h2 id="year-2021">2021</h2>
+        <article id="CN112232511B" data-country="CN" data-rank="4" data-application="CN202011470331.3">
+            <div class="meta">
+                <a href="https://patents.google.com/patent/CN112232511B/zh">CN112232511B ↗</a> <a href="https://patentimages.storage.googleapis.com/7d/01/30/f1227a00acf457/CN112232511B.pdf" aria-label="Grant PDF for CN112232511B">PDF</a>
+                <time datetime="2021-03-30">2021-03-30</time>
+            </div>
+            <h3>Automatic compression of pretrained language models for multiple tasks</h3>
+            <p class="title" lang="zh-CN">面向多任务的预训练语言模型自动压缩方法及平台</p>
+            <p class="authors"><span lang="zh-CN">王宏升、胡胜健、傅家庆、<strong>杨非</strong></span></p>
+        </article>
+    </section>
+    <footer>
+        <p>Updated December 31, 2026. Patent numbers link to Google Patents. Chinese titles are accompanied by English summaries. Each national grant is counted separately, including grants in the same patent family.</p>
+        <a href="#top">Back to top ↑</a>
+    </footer>
+</main>
+<script>
+    const query = document.querySelector('#query');
+    const first = document.querySelector('#first');
+    const buttons = document.querySelectorAll('.filters button');
+    const sections = document.querySelectorAll('section');
+    const normalize = s => s.toLowerCase().replace(/[\s,.-]/g, '');
+    const records = Array.from(document.querySelectorAll('article'), element => ({
+        element,
+        text: normalize(element.textContent + ' ' + element.dataset.application + ' Fei Yang 杨非')
+    }));
+    let country = 'all';
+    function filter() {
+        const terms = query.value.trim().split(/\s+/).map(normalize);
+        let count = 0;
+        for (const {element, text} of records) {
+            element.hidden = (country !== 'all' && country !== element.dataset.country)
+                || (first.checked && element.dataset.rank !== '1')
+                || !terms.every(term => text.includes(term));
+            if (!element.hidden) count++;
+        }
+        for (const section of sections) section.hidden = !section.querySelector('article:not([hidden])');
+        for (const button of buttons) button.setAttribute('aria-pressed', button.dataset.country === country);
+        document.querySelector('#count').textContent = count + ' of ' + records.length + ' grants';
+        document.querySelector('#empty').hidden = count !== 0;
+    }
+    for (const button of buttons) button.addEventListener('click', () => {
+        country = button.dataset.country;
+        filter();
+    });
+    query.addEventListener('input', filter);
+    first.addEventListener('change', filter);
+    document.querySelector('#reset').addEventListener('click', () => {
+        query.value = '';
+        first.checked = false;
+        country = 'all';
+        filter();
+        query.focus();
+    });
+    filter();
+    document.querySelector('.controls').hidden = false;
+</script>
+</body>
+</html>
